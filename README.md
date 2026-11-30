@@ -1,2 +1,2 @@
 # aroundmiles
-Around Miles the Photography Services
+Around Miles the Photography
